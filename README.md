@@ -19,9 +19,10 @@ Open `index.html` in your browser. The page has no build step or external runtim
 3. Select branch `master` and folder `/ (root)`.
 4. Save. GitHub will display the published Pages URL when deployment is ready.
 
-## Before launch
+## Chrome Web Store
 
-- Replace the “Coming soon to Chrome Web Store” placeholder with the official listing URL after the extension is published.
+Install Zenvora: https://chromewebstore.google.com/detail/zenvora/aiiigcglnnnclihnnblmgadigggkknie
+
 - Add real screenshots captured from the released extension. The hero preview on this page is an illustrative UI mockup, not a live extension screenshot.
 - Review product and privacy wording against the final published extension build before launch.
 
